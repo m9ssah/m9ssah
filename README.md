@@ -2,14 +2,14 @@
 
 ---
 
-### hallo, i'm massah :D
+### hallo, i'm massah ^_^
 
 
-Pursuing CS @ UofT
+pursuing CS @ uoft
 
-Incoming System Architect @ AMD
+system architect @ AMD
 
-Interested in autonomous driving, inference & graphics programming  
+interested in inference, systems programming & autonomous vehicles  
 
 ---
 
